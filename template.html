@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* 小红书 3:4 比例，设置一个基础画布尺寸 */
+        body {
+            margin: 0;
+            padding: 0;
+            width: 900px;
+            height: 1200px;
+            background-color: #E6F4FB; /* 你的爆款笔记那种浅蓝色 */
+            font-family: 'Helvetica Neue', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            background: white;
+            width: 760px;
+            height: 1060px;
+            border-radius: 40px;
+            padding: 60px;
+            box-sizing: border-box;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .title {
+            font-size: 64px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 40px;
+            border-bottom: 4px solid #82C5E9;
+            padding-bottom: 20px;
+        }
+        .section-title {
+            font-size: 36px;
+            font-weight: bold;
+            color: #555;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        .content {
+            font-size: 32px;
+            color: #444;
+            line-height: 1.6;
+        }
+        .example-box {
+            background-color: #F8F9FA;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-size: 28px;
+            border-left: 8px solid #82C5E9;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="title">{{TITLE}}</div>
+        
+        <div class="section-title">✨ 基本释义</div>
+        <div class="content">{{MEANING}}</div>
+        
+        <div class="section-title">🔗 接续</div>
+        <div class="content">{{CONNECTION}}</div>
+        
+        <div class="section-title">📖 例句</div>
+        <div class="content">{{EXAMPLES}}</div>
+    </div>
+</body>
+</html>
